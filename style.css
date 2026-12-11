@@ -203,6 +203,9 @@ a{
 }
 
 .header-socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     color: var(--text-secondary);
     transition: color 0.2s ease;
 }
@@ -214,6 +217,7 @@ a{
 .header-socials svg {
     width: 22px;
     height: 22px;
+    display: block;
 }
 
 .profile-link {
@@ -306,7 +310,14 @@ a{
 .contact-links svg {
     width: 20px;
     height: 20px;
-    fill: currentColor;
+}
+
+.contact-links [data-lucide],
+.contact-links .lucide,
+.header-socials [data-lucide],
+.header-socials .lucide {
+    fill: none;
+    stroke: currentColor;
 }
 
 .stack-container,
