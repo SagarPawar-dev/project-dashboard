@@ -49,6 +49,7 @@ Built as part of **The Odin Project** curriculum.
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Tic-Tac-Toe** | Local 2-Player and 3-difficulty bot game with Minimax Hard mode | HTML, CSS, JS | [Live](https://sagarpawar-dev.github.io/tic-tac-toe/) • [Repo](https://github.com/SagarPawar-dev/tic-tac-toe) |
 | **Etch A Sketch** | Interactive browser drawing pad with custom grid sizing | HTML, CSS, JS | [Live](https://sagarpawar-dev.github.io/Etch-a-sketch/) • [Repo](https://github.com/SagarPawar-dev/Etch-a-sketch) |
 | **Rock Paper Scissors** | Interactive game against randomized computer choices | HTML, CSS, JS | [Live](https://sagarpawar-dev.github.io/rock-paper-scissors/) • [Repo](https://github.com/SagarPawar-dev/rock-paper-scissors) |
 | **Calculator** | Arithmetic calculator with keyboard and button input support | HTML, CSS, JS | [Live](https://sagarpawar-dev.github.io/Calculator/) • [Repo](https://github.com/SagarPawar-dev/Calculator) |
